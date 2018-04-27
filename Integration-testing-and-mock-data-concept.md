@@ -38,3 +38,8 @@ We should provide a way to start up the service as a mock service.
   - The mock service only serves the requests that were recorded (required requests need to be added to the remote service's test or a registry of files, so they get exposed). 
   - The service either be a simple express application with all endpoints or a simple router.
   - The service could also be mocked using nock
+
+```Javascript
+const languageService = require('@joinbox/language-service');
+const mockLanguageService = await languageService.mock.start(options);
+```
