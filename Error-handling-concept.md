@@ -23,6 +23,7 @@ An error shall not crash the application. (Except for Bugs)
 ## Request ID's
 
 Each request shall be propagated with a UUID4 request id if not set by the client.
+Therefor a loopback component shall be created.
 
 ## Loopback Middelware
 
