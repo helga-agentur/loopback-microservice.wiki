@@ -17,7 +17,9 @@ Some recommendations for good sources for general know-how about error handling.
 A function shall handle it's errors in a consistent way. Which means a function never throws and returns errors.  
 The client shall be able to handle the errors.  
 The MicroserviceError Object shall be used to create errors.   
-Errors shall have a message, status-code and an error-code.  
+Errors shall have a message, status-code and an name.  
+The error message shall be as descriptive as possible and human readable so the client knows what to do about the failing request.
+The status-code shall be a [HTTP Status Code](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes)
 An error shall not crash the application. (Except for Bugs)  
 
 ## Request ID's
