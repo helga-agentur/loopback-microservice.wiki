@@ -1,14 +1,9 @@
-[Loopback Docs](http://apidocs.loopback.io/loopback-datasource-juggler/#modelclass-registerproperty)
+[Loopback Docs](http://apidocs.loopback.io/loopback-datasource-juggler/#modelbuilder-prototype-defineproperty)
 
 ```
-// The Loopback Model (access inside an operation hook)
-const { Model } = ctx;
-const { modelName, modelBuilder } = Model;
+// The Loopback Model
+const model;
 
-
-modelBuilder.extendModel(modelName, {
-    propertyName: String,
-});
-Model.registerProperty(translationKey);
+model.defineProperty('proppertyName', { type: String });
 
 ```
