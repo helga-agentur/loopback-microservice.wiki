@@ -11,6 +11,8 @@ model.defineProperty('proppertyName', { type: String });
 
 ```
 
+Refs: https://github.com/strongloop/loopback-datasource-juggler/blob/2d76947c07193f41374ffca1a9991b3a23d6c565/lib/model.js#L370
+
 ```
 // extendModel varinat
 const { modelName, modelBuilder } = model;
@@ -23,3 +25,4 @@ Model.registerProperty(translationKey);
 
 
 ```
+Refs: https://github.com/strongloop/loopback-datasource-juggler/blob/2d76947c07193f41374ffca1a9991b3a23d6c565/lib/model-builder.js#L772
