@@ -4,13 +4,15 @@ The difference between `defineProperty` and `extendModel` is that `defineProerty
 
 
 ```
-// The Loopback Model
+// defineProperty variant
 const model;
 
 model.defineProperty('proppertyName', { type: String });
 
+```
 
-// The Loopback Model 
+```
+// extendModel varinat
 const { modelName, modelBuilder } = model;
 
 
