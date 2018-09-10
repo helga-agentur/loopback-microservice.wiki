@@ -1,7 +1,7 @@
 # Abstract
 
 The purpose of this document is to describe how to handle errors in our microservice stack.
-Not handling errors or handling the in a worn manner clan lead do very nasty debugging to be able to isolate and fix an error, therefore the error handling in the stack shall follow the same strategy across all our services.
+Not handling errors or handling them in a wrong manner can lead to very nasty debugging, to be able to isolate and fix an error, therefore the error handling in the stack shall follow the same strategy across all our services.
 
 ## Sources:
 
